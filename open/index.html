@@ -23,17 +23,17 @@
    * Physical destinations live here.
    */
   const links = {
-    udd: 'https://greatdaneworld.dog/?tag=udd',
-    std: 'https://greatdaneworld.dog/?tag=std',
-    gdca: 'https://greatdaneworld.dog/?tag=gdca',
+    udd: 'https://thegreatdaneworld.com/?tag=udd',
+    std: 'https://thegreatdaneworld.com/?tag=std',
+    gdca: 'https://thegreatdaneworld.com/?tag=gdca',
     gdm: 'https://greatdanemagazine.com/',
-    gdrep: 'https://greatdaneworld.dog/?tag=gdrep',
-    gdrev: 'https://greatdaneworld.dog/?tag=gdrev',
-    gdw: 'https://greatdaneworld.dog/',
-    dd: 'https://greatdaneworld.dog/?tag=dd',
-	dq: 'https://greatdaneworld.dog/?tag=dq',
-    ddc_almanach: 'https://greatdaneworld.dog/?tag=ddc_almanach',
-	  gdi: 'https://greatdaneworld.dog/?tag=gdi'
+    gdrep: 'https://thegreatdaneworld.com/?tag=gdrep',
+    gdrev: 'https://thegreatdaneworld.com/?tag=gdrev',
+    gdw: 'https://thegreatdaneworld.com/',
+    dd: 'https://thegreatdaneworld.com/?tag=dd',
+	dq: 'https://thegreatdaneworld.com/?tag=dq',
+    ddc_almanach: 'https://thegreatdaneworld.com/?tag=ddc_almanach',
+	  gdi: 'https://thegreatdaneworld.com/?tag=gdi'
   };
 
   if (Object.prototype.hasOwnProperty.call(links, id)) {
@@ -46,7 +46,7 @@
    * The backend resolver decides where the physical PDF lives.
    */
 	window.location.replace(
-	  'https://greatdaneworld.dog/?doc=' +
+	  'https://thegreatdaneworld.com/?doc=' +
 	  encodeURIComponent(id) +
   '&from=gretdain'
 );
