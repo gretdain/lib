@@ -429,27 +429,6 @@ body.homepage { --home-header-height:50px; background:var(--home-cream); color:v
 .homepage .header-top,.homepage .header-top__container { height:var(--home-header-height); background:rgba(18,34,42,.98); }
 .homepage .header-top { z-index:1500; box-shadow:0 1px 0 rgba(246,236,216,.15); }
 .homepage .header-top__container { padding:0 clamp(18px,4.3vw,72px); max-width:none; color:#f6eee2; justify-content:space-between; }
-/* The sign is centered in the MENU BAR, independently of the two side buttons. */
-.homepage .header-top__container .title {
-  position:absolute;
-  top:50%; left:50%;
-  transform:translate(-50%, -50%);
-  margin:0; padding:0;
-  width:min(580px, calc(100% - 160px));
-  display:flex; align-items:center; justify-content:center;
-  text-align:center; min-width:0;
-  pointer-events:none;
-}
-.homepage .site-mark { display:block; width:100%; }
-.homepage .site-mark__desktop,.homepage .site-mark__mobile {
-  display:block; width:100%; height:46px; overflow:visible;
-  filter:drop-shadow(0 1px 0 rgba(0,0,0,.22));
-}
-.homepage .site-mark__mobile { display:none; }
-.homepage .site-mark__frame { fill:rgba(251,244,231,.035); stroke:#d4b082; stroke-width:1.55; }
-.homepage .site-mark__corner { fill:none; stroke:#c9a06e; stroke-width:1.35; stroke-linecap:round; stroke-linejoin:round; }
-.homepage .site-mark__title { fill:#f4e9d8; font:normal 500 22px Georgia, 'Times New Roman', serif; letter-spacing:.03em; }
-.homepage .site-mark__sep { fill:#c7a170; font:normal 500 17px Georgia, 'Times New Roman', serif; }
 .homepage .menu-button,.homepage .link-button { background:transparent; width:48px; height:48px; display:grid; place-items:center; }
 .homepage .menu-button:hover,.homepage .link-button:hover { background:rgba(255,255,255,.08); }
 .homepage .menu-button img,.homepage .link-button img { width:28px; height:28px; padding:1px; filter:brightness(0) invert(1); opacity:.9; }
@@ -651,17 +630,6 @@ body.homepage { --home-header-height:50px; background:var(--home-cream); color:v
   .home-hero__actions { flex-direction:column; align-items:flex-start; }
   .home-hero__art { height:260px; }
 }
-/* Separate Russian-only SVG for tablets and phones (768px inclusive). */
-@media (max-width:768px) {
-  .homepage .header { height:var(--home-header-height); min-height:var(--home-header-height); }
-  .homepage .header-top,.homepage .header-top__container { height:var(--home-header-height); }
-  .homepage .header-top__container .title {
-    width:min(250px, calc(100% - 116px));
-  }
-  .homepage .site-mark__desktop { display:none; }
-  .homepage .site-mark__mobile { display:block; height:44px; }
-  .homepage .site-mark__title { font-size:30px; }
-}
 
 /* ------------------------------------------------------------
    Fullscreen gallery: keep Fancybox above the fixed site header.
@@ -739,81 +707,8 @@ body.homepage.homepage-lightbox-open .header {
 <div class="add-swiper-container">
 <div class="header__top header-top">
 <div class="container header-top__container">
-<div class="menu">
-<button aria-controls="site-menu" aria-expanded="false" aria-label="Меню" class="menu-button" type="button">
-<img alt="" src="img/burger.svg"/>
-</button>
-<nav aria-label="Разделы сайта" class="dropdown-content" id="site-menu" style="left:1px">
-<a href="#eval">Оценка</a>
-<a href="#anatomy">Биология</a>
-<a href="#history">История</a>
-<a href="#faces">Лица</a>
-<a href="#breeding">Селекция</a>
-<a href="#books">Библиотека</a>
-<a href="#vet">Здоровье</a>
-</nav>
-</div>
-<div class="title">
-<div aria-label="Немецкий дог — Deutsche Dogge — Great Dane" class="site-mark" role="img">
-<svg class="site-mark__desktop" viewBox="0 0 720 68" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-<g transform="translate(0 -9)">
-<rect class="site-mark__frame" x="16" y="14" width="688" height="58" rx="8" ry="8"/>
-<path class="site-mark__corner" d="M34 30c0-5 4-9 9-9h16M34 30v12M34 56v0c0 5 4 9 9 9h16"/>
-<path class="site-mark__corner" d="M686 30c0-5-4-9-9-9h-16M686 30v12M686 56v0c0 5-4 9-9 9h-16"/>
-<path class="site-mark__corner" d="M34 30c0-5 4-9 9-9 3 0 5 1 7 3 2-2 4-3 7-3M34 56c0 5 4 9 9 9 3 0 5-1 7-3 2 2 4 3 7 3"/>
-<path class="site-mark__corner" d="M686 30c0-5-4-9-9-9-3 0-5 1-7 3-2-2-4-3-7-3M686 56c0 5-4 9-9 9-3 0-5-1-7-3-2 2-4 3-7 3"/>
-<text class="site-mark__title" text-anchor="middle" x="360" y="49">Немецкий дог <tspan class="site-mark__sep">✦</tspan> Deutsche Dogge <tspan class="site-mark__sep">✦</tspan> Great Dane</text>
-</g>
-</svg>
-<svg class="site-mark__mobile" viewBox="0 0 320 68" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-<g transform="translate(0 -9)">
-<rect class="site-mark__frame" x="12" y="14" width="296" height="58" rx="8" ry="8"/>
-<path class="site-mark__corner" d="M26 28c0-4 4-8 8-8h12M26 28v9M26 58c0 4 4 8 8 8h12"/>
-<path class="site-mark__corner" d="M294 28c0-4-4-8-8-8h-12M294 28v9M294 58c0 4-4 8-8 8h-12"/>
-<path class="site-mark__corner" d="M26 28c0-4 4-8 8-8 3 0 4 1 6 3 2-2 4-3 6-3M26 58c0 4 4 8 8 8 3 0 4-1 6-3 2 2 4 3 6 3"/>
-<path class="site-mark__corner" d="M294 28c0-4-4-8-8-8-3 0-4 1-6 3-2-2-4-3-6-3M294 58c0 4-4 8-8 8-3 0-4-1-6-3-2 2-4 3-6 3"/>
-<text class="site-mark__title" text-anchor="middle" x="160" y="49">Немецкий дог</text>
-</g>
-</svg>
-</div>
-</div>
-<div class="links">
-<button aria-controls="links-menu" aria-expanded="false" aria-label="Ссылки" class="link-button" type="button">
-<img alt="" src="img/ext_link.svg"/>
-</button>
-<nav aria-label="Внешние ссылки" class="dropdown-content" id="links-menu" style="right:1px">
-<a href="https://greatdanegnosis.wordpress.com/" rel="noopener" target="_blank">
-      Great Dane Gnosis
-    </a>
-<a href="http://nkp.greatdanes.dog" rel="noopener" target="_blank">
-      Российский клуб
-    </a>
-<a href="https://greatdanes.dog" rel="noopener" target="_blank">
-      Российский портал
-    </a>
-<a href="https://www.quintessa.net.au/cgi-bin/geneal.pl?gens=5&amp;pattern=dolf&amp;db=Quintess.dbw&amp;op=search" rel="noopener" target="_blank">
-      Quintessa
-    </a>
-<a href="https://www.danesworld.info/pedigree.php?" rel="noopener" target="_blank">
-      Danesworld Pedigrees
-    </a>
-<a href="https://breedpedigrees.com/pedpoint/pp_search.php" rel="noopener" target="_blank">
-      River Rock Pedigrees
-    </a>
-<a href="https://www.ginnie.com/greatdanes.htm" rel="noopener" target="_blank">
-      Ginnie's page
-    </a>
-<a href="https://gesunde-dogge.de/" rel="noopener" target="_blank">
-      Gesunde-dogge Deutschland
-    </a>
-<a href="https://gretdain.com/eu-gallery.html" rel="noopener" target="_blank">
-      Галлерея Eu Ch 1900-1980
-    </a>
-<a href="https://gretdain.com/gd-foundation.html" rel="noopener" target="_blank">
-      Time traveller photos
-    </a>
-</nav>
-</div>
+<script src="js/header.js" data-page="index"></script>
+<noscript><a href="index.html">Немецкий дог — Главная</a></noscript>
 <script src="js/dropdown.js"></script>
 </div>
 </div>

@@ -1382,9 +1382,7 @@ body.anatomy-body{
 
 
 /* ==========================================================================
-   11. Shared ornate banner mark for thematic pages.
-   Use by adding class="ornate-banner" to .header-top__container and placing
-   the inline SVG banner inside .title. Works on desktop and mobile.
+   11. Shared SVG site title and thematic-page header controls.
    ========================================================================== */
 
 .header-top__container.ornate-banner {
@@ -1411,7 +1409,62 @@ body.anatomy-body{
   filter: brightness(0) invert(1);
 }
 
-.header-top__container.ornate-banner .title {
+/* Native responsive image, shared by all seven pages. */
+.header-top__container picture.title {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: block;
+  width: min(580px, calc(100% - 160px));
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  pointer-events: none;
+}
+
+.header-top__container picture.title img {
+  display: block;
+  width: 100%;
+  height: 46px;
+  padding: 0;
+  border: 0;
+  object-fit: contain;
+  filter: drop-shadow(0 1px 0 rgba(0,0,0,.22));
+}
+
+/* The thematic pages retain their original 10% container side padding. */
+.header-top__container.ornate-banner picture.title {
+  width: min(580px, calc(80% - 116px));
+}
+
+@media (max-width: 768px) {
+  .header-top__container picture.title {
+    width: min(250px, calc(100% - 116px));
+  }
+  .header-top__container picture.title img {
+    height: 44px;
+  }
+  .header-top__container.ornate-banner picture.title {
+    width: min(250px, calc(90% - 116px));
+  }
+}
+
+/* At exactly 768px the old container switches to 10% side padding. */
+@media (width: 768px) {
+  .header-top__container.ornate-banner picture.title {
+    width: min(250px, calc(80% - 116px));
+  }
+}
+
+.header-top__container noscript a {
+  color: #f4e9d8;
+  font: 16px Georgia, 'Times New Roman', serif;
+}
+
+/* Temporary compatibility for unconverted pages with inline .site-mark SVGs.
+   Remove this block after migrating all remaining pages. */
+.header-top__container.ornate-banner div.title {
   margin: auto;
   text-align: center;
   display: flex;
@@ -1465,12 +1518,7 @@ body.anatomy-body{
 }
 
 @media (max-width: 768px) {
-  .header-top__container.ornate-banner {
-    min-height: 50px;
-    height: 50px;
-  }
-
-  .header-top__container.ornate-banner .title {
+  .header-top__container.ornate-banner div.title {
     padding: 0 8px;
   }
 
