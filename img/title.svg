@@ -1,0 +1,10 @@
+<svg viewBox="0 0 720 68" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(0 -9)">
+    <rect fill="#fbf4e7" fill-opacity=".035" stroke="#d4b082" stroke-width="1.55" x="16" y="14" width="688" height="58" rx="8" ry="8"/>
+    <path fill="none" stroke="#c9a06e" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" d="M34 30c0-5 4-9 9-9h16M34 30v12M34 56v0c0 5 4 9 9 9h16"/>
+    <path fill="none" stroke="#c9a06e" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" d="M686 30c0-5-4-9-9-9h-16M686 30v12M686 56v0c0 5-4 9-9 9h-16"/>
+    <path fill="none" stroke="#c9a06e" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" d="M34 30c0-5 4-9 9-9 3 0 5 1 7 3 2-2 4-3 7-3M34 56c0 5 4 9 9 9 3 0 5-1 7-3 2 2 4 3 7 3"/>
+    <path fill="none" stroke="#c9a06e" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" d="M686 30c0-5-4-9-9-9-3 0-5 1-7 3-2-2-4-3-7-3M686 56c0 5-4 9-9 9-3 0-5-1-7-3-2 2-4 3-7 3"/>
+    <text fill="#f4e9d8" font-family="Georgia, Times New Roman, serif" font-weight="500" font-size="22" letter-spacing=".03em" text-anchor="middle" x="360" y="49">Немецкий дог <tspan fill="#c7a170" font-size="17">✦</tspan> Deutsche Dogge <tspan fill="#c7a170" font-size="17">✦</tspan> Great Dane</text>
+  </g>
+</svg>

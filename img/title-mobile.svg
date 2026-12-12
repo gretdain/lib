@@ -1,0 +1,10 @@
+<svg viewBox="0 0 320 68" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(0 -9)">
+    <rect fill="#fbf4e7" fill-opacity=".035" stroke="#d4b082" stroke-width="1.55" x="12" y="14" width="296" height="58" rx="8" ry="8"/>
+    <path fill="none" stroke="#c9a06e" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" d="M26 28c0-4 4-8 8-8h12M26 28v9M26 58c0 4 4 8 8 8h12"/>
+    <path fill="none" stroke="#c9a06e" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" d="M294 28c0-4-4-8-8-8h-12M294 28v9M294 58c0 4-4 8-8 8h-12"/>
+    <path fill="none" stroke="#c9a06e" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" d="M26 28c0-4 4-8 8-8 3 0 4 1 6 3 2-2 4-3 6-3M26 58c0 4 4 8 8 8 3 0 4-1 6-3 2 2 4 3 6 3"/>
+    <path fill="none" stroke="#c9a06e" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" d="M294 28c0-4-4-8-8-8-3 0-4 1-6 3-2-2-4-3-6-3M294 58c0 4-4 8-8 8-3 0-4-1-6-3-2 2-4 3-6 3"/>
+    <text fill="#f4e9d8" font-family="Georgia, Times New Roman, serif" font-weight="500" font-size="30" letter-spacing=".03em" text-anchor="middle" x="160" y="49">Немецкий дог</text>
+  </g>
+</svg>
